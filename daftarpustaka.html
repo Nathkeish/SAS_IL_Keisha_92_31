@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daftar Pustaka - Sehat Bersama</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="daftarpustaka.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header">
+            <img src="BAnner.png" alt="Header website">
+        </div>
+    </header>
+
+    <!-- AYAT BERJALAN -->
+    <div class="ayat">
+        <div class="ayat-text">
+            ✦ Amsal 17:22 "Hati yang gembira adalah obat yang manjur, tetapi semangat yang patah mengeringkan tulang." ✦
+        </div>
+    </div>
+
+    <!-- BINTANG JATUH -->
+    <div id="falling-container"></div>
+
+    <script>
+        function createStar() {
+            const container = document.getElementById('falling-container');
+            const star = document.createElement('div');
+
+            star.textContent = '⭐';
+            star.classList.add('mickey-item');
+
+            star.style.left = Math.random() * 100 + 'vw';
+
+            const size = Math.random() * 15 + 15;
+            star.style.fontSize = size + 'px';
+
+            const duration = Math.random() * 4 + 4;
+            star.style.animationDuration = duration + 's';
+
+            container.appendChild(star);
+
+            setTimeout(() => {
+                star.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createStar, 400);
+    </script>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="topnav">
+
+        <a href="index.html">
+            <img src="beranda (1).png" alt="Beranda">
+        </a>
+
+        <!-- SDGS BUTTON + DROPDOWN -->
+        <div class="nav-dropdown">
+
+            <a href="sdgs.html" class="sdgs-nav-button">
+                <img src="sdgs (1).png" alt="SDGs">
+            </a>
+
+            <div class="dropdown-content">
+                <a href="sdgs.html#permasalahan">Permasalahan di Sekitarku</a>
+                <a href="sdgs.html#solusi">Solusi</a>
+                <a href="sdgs.html#tantangan">Tantangan</a>
+                <a href="sdgs.html#pancasila">Hubungan dengan Pancasila</a>
+            </div>
+
+        </div>
+
+        <!-- KERJA SAMA BUTTON + DROPDOWN -->
+        <div class="nav-dropdown">
+
+            <a href="kerjasama.html">
+                <img src="kerjasama.png" alt="Kerja Sama">
+            </a>
+
+            <div class="dropdown-content">
+                <a href="kerjasama.html#bilateral">Bilateral</a>
+                <a href="kerjasama.html#regional">Regional</a>
+                <a href="kerjasama.html#multilateral">Multilateral</a>
+            </div>
+
+        </div>
+
+        <a href="IPS.html">
+            <img src="ips.png" alt="IPS">
+        </a>
+
+        <a href="tentangkami.html">
+            <img src="TENTANG KAMI.png" alt="Tentang Kami">
+        </a>
+
+        <a href="daftarpustaka.html">
+            <img src="daftarpustaka.png" alt="Daftar Pustaka">
+        </a>
+
+    </nav>
+
+    <!-- JUDUL HALAMAN -->
+    <section class="intro-box">
+
+        <h1>Daftar Pustaka ♡ ヾ(⌐■_■)ノ♪</h1>
+
+        <p>
+            Berikut merupakan daftar sumber informasi dan referensi gambar
+            yang digunakan dalam pembuatan website
+            <i>Siswi Sehat, Masa Depan Kuat!</i>
+            Seluruh tautan di bawah ini dapat diklik untuk mengunjungi
+            sumber aslinya. Terima kasih kepada semua pihak yang telah
+            menyediakan informasi dan gambar untuk mendukung proyek ini! 🌷
+        </p>
+
+    </section>
+
+    <!-- SUMBER INFORMASI -->
+    <section class="source-section">
+
+        <div class="source-heading">
+            <h2>♡ Sumber Informasi ♡</h2>
+            <p>Referensi yang digunakan dalam penyusunan materi website.</p>
+        </div>
+
+        <div class="source-folder">
+
+            <div class="source-grid">
+
+                <a class="source-button" href="https://www.peanuts.com/take-care" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">01</span>
+                    <span class="source-name">Take Care with Peanuts</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://globalgoals.org/goals/3-good-health-and-well-being/" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">02</span>
+                    <span class="source-name">Tujuan SDGs</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://research.un.org/en/unmembers/currentmembers" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">03</span>
+                    <span class="source-name">Mengenai SDGs</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://www.gaiaeducation.org/blog/103256-sdg-3-good-health-and-wellbeing" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">04</span>
+                    <span class="source-name">Mengenai SDG 3</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://indonesia.un.org/id/sdgs/3/key-functions#sdg-tab-content" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">05</span>
+                    <span class="source-name">Tujuan SDG 3</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://www.bappenas.go.id/id/berita/indonesia-dan-australia-resmikan-kemitraan-kita-sehat-dengan-total-investasi-aud-100-juta-fEObG" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">06</span>
+                    <span class="source-name">Pengertian Bilateral</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SUMBER GAMBAR -->
+    <section class="source-section image-sources">
+
+        <div class="source-heading">
+            <h2>♡ Sumber Gambar ♡</h2>
+            <p>Referensi gambar yang digunakan dalam website ini.</p>
+        </div>
+
+        <div class="source-folder">
+
+            <div class="source-grid">
+
+                <a class="source-button" href="https://www.peanuts.com/take-care" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">01</span>
+                    <span class="source-name">Gambar 1</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://schulzmuseum.org/nte-2/take-care-with-peanuts/" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">02</span>
+                    <span class="source-name">Gambar 2</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://www.imdb.com/title/tt35009573/" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">03</span>
+                    <span class="source-name">Gambar 3</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://unima.ac.id/sdgs" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">04</span>
+                    <span class="source-name">Gambar 4</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://www.halodoc.com/kesehatan/hidup-sehat?srsltid=AY6E960pf1_VjNmBUdi4oMUbdu2dHx1bUNIRbvU16vgL7d1mChEy-z3I" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">05</span>
+                    <span class="source-name">Halodoc - Hidup Sehat</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+                <a class="source-button" href="https://marriagemissions.com/sympathize-comfort-friends-careful/" target="_blank" rel="noopener noreferrer">
+                    <span class="source-number">06</span>
+                    <span class="source-name">Marriage Missions</span>
+                    <span class="source-arrow">↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CREDITS FOOTER -->
+    <footer class="credits-footer">
+
+        <div class="credits-top">
+
+            <h2>A Little Note Before You Go ♡</h2>
+
+            <p>
+                Thank you for visiting a website made by
+                <b>Nathania Keisha Suprijadi</b> class 92/31!
+            </p>
+
+            <p>
+                Small steps today, a healthier world tomorrow.
+            </p>
+
+        </div>
+
+        <div class="credits-bottom">
+
+            <p class="credits-name">Made with Care ♡</p>
+
+            <p class="copyright">
+                © 2026 | Siswi Sehat, Masa Depan Kuat - SDG 3
+            </p>
+
+        </div>
+
+        <pre class="snoopy-art"> ⠀⠀⠀⠀⠀⡀⠀⠀⠀⠨⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠽⠅⠀⠀⠀⠀⠀⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠚⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠠⣤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣤⠶⠛⠉⠉⠉⠛⠲⢦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣶⣾⣯⣭⡉⠉⠉⠉⢓⡢⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠠⠾⠯⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠙⢷⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⠟⠛⠉⠁⠀⠈⠙⠻⣟⡒⠈⠉⠉⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⡤⠶⠖⠒⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣆⠀⠀⠀⠀⠀⠀⠀⣰⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠈⢻⣦⠶⢄⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣠⡴⠛⠁⠀⠀⠀⠀⠀⠀⠰⣄⠀⠀⠀⠀⠀⠀⠀⠀⡠⢠⣦⣧⣶⣹⣆⠀⠀⠀⠀⠀⢰⣿⣿⠃⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⢿⠀⠀⠳⡄⠀⠀⠀⠀
+⠀⠀⠀⢀⡴⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠀⠀⠀⠀⠀⠀⣰⢣⣿⡿⣻⣿⣧⣿⠀⠀⠀⠀⣠⣿⡿⠃⠀⠀⠀⣳⡀⠀⠀⠀⠀⠀⠀⠘⠀⠀⠀⠘⡆⠀⠀⠀
+⠀⠀⠀⣼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠃⣿⣿⣷⣿⣿⣿⢸⣧⣀⡤⠊⠁⠀⠀⠀⡴⠛⠿⠍⠙⠲⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⣀⠀⠀
+⠀⢀⣀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡏⢸⣿⣿⣿⣿⣿⡿⣼⠏⠁⠀⠀⠀⠀⠀⠸⡿⠦⠀⠀⠀⠀⢹⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠬⠛⡆
+⢰⣡⣤⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⣼⣿⣿⣿⣿⣿⢣⡟⠀⠀⠛⠛⠛⠛⠛⠛⠛⠂⠀⠀⠀⠀⢸⡇⠀⠀⠀⢰⡿⣄⠀⠀⠀⢀⣠⡇
+⠘⢿⣿⠟⠙⣤⣀⣀⡀⠀⠀⠀⢀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣼⡔⣿⣿⣿⡿⣛⣵⣿⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠾⣄⣀⣀⣠⡼⠁⠈⠳⢤⣤⡤⠾⠁
+⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠻⢮⣭⠵⠞⠉⠉⠉⠉⠙⠛⠛⠉⠛⠋⠉⠛⠛⠛⠛⠋⠉⠁⠀⠀⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀</pre>
+
+    </footer>
+
+</body>
+</html>

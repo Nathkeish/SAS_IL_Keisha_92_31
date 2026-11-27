@@ -1,0 +1,611 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kerja Sama Internasional - Sehat Bersama</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="kerjasama.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header">
+            <img src="BAnner.png" alt="Header website">
+        </div>
+    </header>
+
+
+    <!-- AYAT BERJALAN -->
+    <div class="ayat">
+        <div class="ayat-text">
+            ✦ Amsal 17:22 "Hati yang gembira adalah obat yang manjur, tetapi semangat yang patah mengeringkan tulang." ✦
+        </div>
+    </div>
+
+
+    <!-- BINTANG JATUH -->
+    <div id="falling-container"></div>
+
+    <script>
+        function createStar() {
+            const container = document.getElementById('falling-container');
+            const star = document.createElement('div');
+
+            star.textContent = '⭐';
+            star.classList.add('mickey-item');
+            star.style.left = Math.random() * 100 + 'vw';
+
+            const size = Math.random() * 15 + 15;
+            star.style.fontSize = size + 'px';
+
+            const duration = Math.random() * 4 + 4;
+            star.style.animationDuration = duration + 's';
+
+            container.appendChild(star);
+
+            setTimeout(() => {
+                star.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createStar, 400);
+    </script>
+
+
+    <!-- NAVIGATION BAR -->
+    <nav class="topnav">
+
+        <a href="index.html">
+            <img src="beranda (1).png" alt="Beranda">
+        </a>
+
+
+        <!-- SDGS DROPDOWN -->
+        <div class="nav-dropdown">
+
+            <a href="sdgs.html">
+                <img src="sdgs (1).png" alt="SDGs">
+            </a>
+
+            <div class="dropdown-content">
+
+                <a href="sdgs.html#permasalahan">
+                    Permasalahan di Sekitarku
+                </a>
+
+                <a href="sdgs.html#solusi">
+                    Solusi
+                </a>
+
+                <a href="sdgs.html#tantangan">
+                    Tantangan
+                </a>
+
+                <a href="sdgs.html#pancasila">
+                    Hubungan dengan Pancasila
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- KERJA SAMA DROPDOWN -->
+        <div class="nav-dropdown">
+
+            <a href="kerjasama.html">
+                <img src="kerjasama.png" alt="Kerja Sama">
+            </a>
+
+            <div class="dropdown-content">
+
+                <a href="kerjasama.html#bilateral">
+                    Bilateral
+                </a>
+
+                <a href="kerjasama.html#regional">
+                    Regional
+                </a>
+
+                <a href="kerjasama.html#multilateral">
+                    Multilateral
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <a href="IPS.html">
+            <img src="ips.png" alt="IPS">
+        </a>
+
+        <a href="tentangkami.html">
+            <img src="TENTANG KAMI.png" alt="Tentang Kami">
+        </a>
+
+        <a href="daftarpustaka.html">
+            <img src="daftarpustaka.png" alt="Daftar Pustaka">
+        </a>
+
+    </nav>
+
+
+    <!-- JUDUL HALAMAN -->
+    <section class="page-heading">
+
+        <h1>Kerja Sama Internasional (●ˇ∀ˇ●)</h1>
+
+        <p>
+            Bersama-sama membangun dunia yang lebih sehat melalui kerja sama antarnegara!
+            Yuk, kenali berbagai bentuk kerja sama internasional dan kontribusinya
+            dalam mendukung SDG 3: Kehidupan Sehat dan Sejahtera.
+        </p>
+
+    </section>
+
+
+    <!-- PENGENALAN TIGA JENIS KERJA SAMA -->
+    <section class="intro-container">
+
+
+        <!-- BILATERAL -->
+        <div class="intro-card">
+
+            <div class="intro-content">
+
+                <h2>Kerja Sama Bilateral</h2>
+
+                <h3>Pengertian</h3>
+
+                <p>
+                    Kerja sama bilateral merupakan hubungan kerja sama yang dilakukan
+                    oleh dua negara untuk mencapai kepentingan dan keuntungan bersama.
+                    Kerja sama ini dapat mencakup berbagai bidang, seperti politik,
+                    ekonomi, pendidikan, kesehatan, dan kebudayaan.
+                </p>
+
+                <h3>Tujuan</h3>
+
+                <p>
+                    Tujuannya adalah mempererat hubungan persahabatan dan diplomatik
+                    antarnegara, meningkatkan kesejahteraan masyarakat, mendorong
+                    pertumbuhan ekonomi, serta bertukar pengetahuan, teknologi,
+                    dan pengalaman untuk mengatasi berbagai permasalahan bersama.
+                </p>
+
+            </div>
+
+            <div class="intro-image">
+                <img src="bilateral.jpg" alt="Ilustrasi kerja sama bilateral">
+            </div>
+
+        </div>
+
+
+        <!-- REGIONAL -->
+        <div class="intro-card">
+
+            <div class="intro-content">
+
+                <h2>Kerja Sama Regional</h2>
+
+                <h3>Pengertian</h3>
+
+                <p>
+                    Kerja sama regional merupakan hubungan kerja sama yang dilakukan
+                    oleh beberapa negara dalam suatu kawasan geografis tertentu.
+                    Negara-negara tersebut biasanya memiliki kedekatan wilayah,
+                    kepentingan, sejarah, atau kebudayaan yang serupa.
+                </p>
+
+                <h3>Tujuan</h3>
+
+                <p>
+                    Kerja sama ini bertujuan menjaga perdamaian dan kestabilan kawasan,
+                    meningkatkan perkembangan ekonomi, mempererat hubungan antarnegara,
+                    serta meningkatkan kesejahteraan masyarakat melalui berbagai
+                    program dan kebijakan bersama.
+                </p>
+
+            </div>
+
+            <div class="intro-image">
+                <img src="regional.jpg" alt="Ilustrasi kerja sama regional">
+            </div>
+
+        </div>
+
+
+        <!-- MULTILATERAL -->
+        <div class="intro-card">
+
+            <div class="intro-content">
+
+                <h2>Kerja Sama Multilateral</h2>
+
+                <h3>Pengertian</h3>
+
+                <p>
+                    Kerja sama multilateral merupakan hubungan kerja sama yang
+                    melibatkan tiga negara atau lebih untuk menangani berbagai
+                    kepentingan dan permasalahan bersama. Kerja sama ini sering
+                    dilakukan melalui organisasi internasional.
+                </p>
+
+                <h3>Tujuan</h3>
+
+                <p>
+                    Tujuannya adalah mengatasi permasalahan global, menjaga perdamaian
+                    dunia, mendukung pembangunan berkelanjutan, serta mendorong
+                    pertukaran pengetahuan, penelitian, dan sumber daya antarnegara
+                    demi mencapai kepentingan bersama.
+                </p>
+
+            </div>
+
+            <div class="intro-image">
+                <img src="multilateral.jpeg" alt="Ilustrasi kerja sama multilateral">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- KERJA SAMA BILATERAL -->
+    <section class="sdg-detail" id="bilateral">
+
+        <div class="detail-heading">
+
+            <span class="detail-label">SUBTEMA 01</span>
+
+            <h2>Kerja Sama Bilateral</h2>
+
+            <p>Indonesia dan Australia — Program KITA SEHAT</p>
+
+        </div>
+
+
+        <div class="detail-content">
+
+            <div class="detail-image">
+
+                <img src="kitasehat.png" alt="Kerja sama kesehatan Indonesia dan Australia">
+
+                <div class="image-caption">
+                    <p>
+                        Kerja sama Indonesia dan Australia melalui program
+                        KITA SEHAT untuk memperkuat sistem kesehatan Indonesia.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="detail-questions">
+
+                <h3>Alasan Indonesia Menjalin Kerja Sama</h3>
+
+                <p>
+                    Indonesia menghadapi berbagai permasalahan kesehatan yang
+                    membutuhkan dukungan sumber daya, pengetahuan, serta teknologi
+                    yang memadai. Oleh karena itu, kerja sama dengan negara lain
+                    menjadi salah satu upaya untuk meningkatkan kualitas pelayanan
+                    kesehatan. Melalui kerja sama bilateral, Indonesia dapat
+                    memperoleh dukungan sekaligus bertukar pengalaman dan
+                    mengembangkan metode baru dalam menghadapi tantangan kesehatan.
+                </p>
+
+
+                <h3>Mitra Kerja Sama</h3>
+
+                <p>
+                    Salah satu mitra kerja sama Indonesia dalam bidang kesehatan
+                    adalah Australia. Kedua negara menjalin kemitraan untuk mendukung
+                    transformasi sistem kesehatan Indonesia melalui program
+                    Australia–Indonesia Partnership for Health Transformation
+                    atau KITA SEHAT.
+                </p>
+
+
+                <h3>Program KITA SEHAT</h3>
+
+                <p>
+                    Program KITA SEHAT merupakan bentuk kemitraan kesehatan
+                    Indonesia dan Australia yang disepakati pada tahun 2025
+                    dan direncanakan berlangsung hingga tahun 2033. Program ini
+                    berfokus pada penguatan pelayanan kesehatan primer, peningkatan
+                    akses dan kualitas fasilitas kesehatan, perbaikan gizi,
+                    peningkatan kemampuan tenaga kesehatan, serta kesiapan
+                    menghadapi ancaman penyakit.
+                </p>
+
+
+                <h3>Manfaat bagi Indonesia dan Masyarakat</h3>
+
+                <p>
+                    Melalui program ini, Indonesia diharapkan dapat meningkatkan
+                    kualitas pelayanan kesehatan, memperluas akses masyarakat
+                    terhadap fasilitas kesehatan, serta memperkuat kemampuan
+                    tenaga medis. Dengan demikian, masyarakat di berbagai daerah
+                    memiliki kesempatan yang lebih baik untuk memperoleh
+                    pelayanan kesehatan yang layak.
+                </p>
+
+
+                <h3>Dukungan terhadap SDG 3</h3>
+
+                <p>
+                    Kerja sama Indonesia dan Australia mendukung SDG 3 karena
+                    berfokus pada peningkatan kualitas pelayanan kesehatan,
+                    pemenuhan kebutuhan gizi, dan kesiapan menghadapi berbagai
+                    permasalahan kesehatan. Upaya tersebut membantu mewujudkan
+                    kehidupan yang sehat dan sejahtera bagi masyarakat dari
+                    segala usia.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- KERJA SAMA REGIONAL -->
+    <section class="sdg-detail" id="regional">
+
+        <div class="detail-heading">
+
+            <span class="detail-label">SUBTEMA 02</span>
+
+            <h2>Kerja Sama Regional</h2>
+
+            <p>ASEAN — Kerja Sama Kesehatan Asia Tenggara</p>
+
+        </div>
+
+
+        <div class="detail-content">
+
+            <div class="detail-image">
+
+                <img src="asean.png" alt="Kerja sama kesehatan negara-negara ASEAN">
+
+                <div class="image-caption">
+                    <p>
+                        Negara-negara ASEAN bekerja sama untuk meningkatkan
+                        kesehatan masyarakat di kawasan Asia Tenggara.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="detail-questions">
+
+                <h3>Organisasi Regional: ASEAN</h3>
+
+                <p>
+                    Association of Southeast Asian Nations (ASEAN) merupakan
+                    organisasi regional yang menaungi negara-negara di kawasan
+                    Asia Tenggara. Dalam bidang kesehatan, ASEAN berupaya
+                    meningkatkan kesehatan masyarakat, memperkuat sistem
+                    pelayanan kesehatan, serta menghadapi berbagai ancaman
+                    penyakit yang dapat memengaruhi negara-negara anggotanya.
+                </p>
+
+
+                <h3>Peran Indonesia dalam ASEAN</h3>
+
+                <p>
+                    Indonesia berperan aktif dalam kerja sama kesehatan ASEAN
+                    melalui Kementerian Kesehatan. Indonesia terlibat dalam
+                    berbagai pertemuan dan pengembangan kebijakan bersama yang
+                    bertujuan meningkatkan kualitas pelayanan kesehatan,
+                    memperkuat pertukaran informasi, serta meningkatkan kesiapan
+                    menghadapi penyakit menular dan ancaman kesehatan lainnya.
+                </p>
+
+
+                <h3>Negara-Negara Anggota</h3>
+
+                <p>
+                    ASEAN terdiri atas sepuluh negara anggota, yaitu Indonesia,
+                    Malaysia, Singapura, Thailand, Filipina, Brunei Darussalam,
+                    Vietnam, Laos, Myanmar, dan Kamboja. Negara-negara tersebut
+                    bekerja sama dalam berbagai bidang, termasuk kesehatan,
+                    untuk menciptakan kawasan Asia Tenggara yang lebih sejahtera.
+                </p>
+
+
+                <h3>Program ASEAN Health Clusters</h3>
+
+                <p>
+                    ASEAN Health Clusters merupakan bentuk kerja sama yang
+                    membahas berbagai prioritas kesehatan di kawasan Asia
+                    Tenggara. Kegiatannya mencakup pembiasaan gaya hidup sehat,
+                    penanganan penyakit dan keadaan darurat, penguatan sistem
+                    kesehatan, keamanan pangan, pertukaran informasi, serta
+                    kesiapan menghadapi wabah dan pandemi.
+                </p>
+
+
+                <h3>Dukungan terhadap SDG 3</h3>
+
+                <p>
+                    Kerja sama kesehatan ASEAN mendukung SDG 3 melalui
+                    peningkatan kesehatan masyarakat di kawasan Asia Tenggara.
+                    Pertukaran pengetahuan, penguatan pelayanan kesehatan,
+                    pencegahan penyakit, dan penerapan gaya hidup sehat
+                    membantu meningkatkan kesejahteraan masyarakat.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- KERJA SAMA MULTILATERAL -->
+    <section class="sdg-detail" id="multilateral">
+
+        <div class="detail-heading">
+
+            <span class="detail-label">SUBTEMA 03</span>
+
+            <h2>Kerja Sama Multilateral</h2>
+
+            <p>WHO — Kerja Sama Kesehatan Dunia</p>
+
+        </div>
+
+
+        <div class="detail-content">
+
+            <div class="detail-image">
+
+                <img src="who.png" alt="World Health Organization">
+
+                <div class="image-caption">
+                    <p>
+                        WHO membantu negara-negara bekerja sama dalam
+                        meningkatkan kesehatan masyarakat dunia.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="detail-questions">
+
+                <h3>Organisasi Internasional: WHO</h3>
+
+                <p>
+                    World Health Organization (WHO) merupakan badan khusus
+                    Perserikatan Bangsa-Bangsa (PBB) yang bertugas mengoordinasikan
+                    berbagai upaya kesehatan dunia. WHO melibatkan negara-negara
+                    anggota dalam menangani berbagai permasalahan kesehatan global
+                    dan meningkatkan kesejahteraan masyarakat.
+                </p>
+
+
+                <h3>Keterlibatan Indonesia dalam WHO</h3>
+
+                <p>
+                    Indonesia menjadi anggota WHO sejak 23 Mei 1950. Sebagai
+                    anggota, Indonesia bekerja sama dengan WHO melalui Kementerian
+                    Kesehatan untuk meningkatkan kualitas pelayanan kesehatan,
+                    menangani penyakit menular maupun tidak menular, serta
+                    memperkuat kesiapan dalam menghadapi berbagai ancaman
+                    kesehatan.
+                </p>
+
+
+                <h3>Program WHO Indonesia Country Cooperation Strategy</h3>
+
+                <p>
+                    WHO Indonesia Country Cooperation Strategy (CCS) 2023–2027
+                    merupakan kerangka kerja sama antara WHO dan Indonesia.
+                    Program ini memiliki tiga prioritas utama, yaitu memperkuat
+                    kolaborasi kesehatan lintas sektor, memperluas cakupan
+                    pelayanan kesehatan, serta meningkatkan kesiapan menghadapi
+                    ancaman kesehatan. Kegiatannya mencakup peningkatan akses
+                    kesehatan, edukasi kesehatan, penanganan penyakit,
+                    kesehatan mental, dan pemenuhan gizi.
+                </p>
+
+
+                <h3>Manfaat bagi Indonesia dan Negara Lain</h3>
+
+                <p>
+                    Melalui kerja sama dengan WHO, Indonesia memperoleh
+                    kesempatan untuk mengembangkan pengetahuan, teknologi,
+                    dan kemampuan dalam bidang kesehatan. Selain itu, berbagai
+                    informasi, pengalaman, serta strategi dapat dibagikan
+                    kepada negara lain sehingga sistem kesehatan menjadi
+                    lebih kuat dan akses pelayanan kesehatan semakin baik.
+                </p>
+
+
+                <h3>Dukungan terhadap SDG 3</h3>
+
+                <p>
+                    Kerja sama Indonesia dengan WHO mendukung SDG 3 karena
+                    berupaya meningkatkan kesehatan dan kesejahteraan masyarakat
+                    dari segala usia. Peningkatan akses pelayanan medis,
+                    pendidikan kesehatan, perhatian terhadap kesehatan mental,
+                    serta pemenuhan gizi merupakan bagian penting dalam
+                    mewujudkan tujuan tersebut.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- KEMBALI KE BERANDA -->
+    <a href="index.html" class="back-home">⌂</a>
+
+
+    <!-- CREDITS FOOTER -->
+    <footer class="credits-footer">
+
+        <div class="credits-top">
+
+            <h2>A Little Note Before You Go ♡</h2>
+
+            <p>
+                Thank you for visiting a website made by
+                <b>Nathania Keisha Suprijadi</b> class 92/31!
+            </p>
+
+            <p>
+                Small steps today, a healthier world tomorrow.
+            </p>
+
+        </div>
+
+
+        <div class="credits-bottom">
+
+            <p class="credits-name">Made with Care ♡</p>
+
+            <p class="copyright">
+                © 2026 | Siswi Sehat, Masa Depan Kuat - SDG 3
+            </p>
+
+        </div>
+
+
+        <pre class="snoopy-art"> ⠀⠀⠀⠀⠀⡀⠀⠀⠀⠨⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠽⠅⠀⠀⠀⠀⠀⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠚⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠠⣤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣤⠶⠛⠉⠉⠉⠛⠲⢦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣶⣾⣯⣭⡉⠉⠉⠉⢓⡢⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠠⠾⠯⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠙⢷⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⠟⠛⠉⠁⠀⠈⠙⠻⣟⡒⠈⠉⠉⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⡤⠶⠖⠒⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣆⠀⠀⠀⠀⠀⠀⠀⣰⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠈⢻⣦⠶⢄⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣠⡴⠛⠁⠀⠀⠀⠀⠀⠀⠰⣄⠀⠀⠀⠀⠀⠀⠀⠀⡠⢠⣦⣧⣶⣹⣆⠀⠀⠀⠀⠀⢰⣿⣿⠃⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⢿⠀⠀⠳⡄⠀⠀⠀⠀
+⠀⠀⠀⢀⡴⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠀⠀⠀⠀⠀⠀⣰⢣⣿⡿⣻⣿⣧⣿⠀⠀⠀⠀⣠⣿⡿⠃⠀⠀⠀⣳⡀⠀⠀⠀⠀⠀⠀⠘⠀⠀⠀⠘⡆⠀⠀⠀
+⠀⠀⠀⣼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠃⣿⣿⣷⣿⣿⣿⢸⣧⣀⡤⠊⠁⠀⠀⠀⡴⠛⠿⠍⠙⠲⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⣀⠀⠀
+⠀⢀⣀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡏⢸⣿⣿⣿⣿⣿⡿⣼⠏⠁⠀⠀⠀⠀⠀⠸⡿⠦⠀⠀⠀⠀⢹⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠬⠛⡆
+⢰⣡⣤⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⣼⣿⣿⣿⣿⣿⢣⡟⠀⠀⠛⠛⠛⠛⠛⠛⠛⠂⠀⠀⠀⠀⢸⡇⠀⠀⠀⢰⡿⣄⠀⠀⠀⢀⣠⡇
+⠘⢿⣿⠟⠙⣤⣀⣀⡀⠀⠀⠀⢀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣼⡔⣿⣿⣿⡿⣛⣵⣿⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠾⣄⣀⣀⣠⡼⠁⠈⠳⢤⣤⡤⠾⠁
+⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠻⢮⣭⠵⠞⠉⠉⠉⠉⠙⠛⠛⠉⠛⠋⠉⠛⠛⠛⠛⠋⠉⠁⠀⠀⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀</pre>
+
+    </footer>
+
+</body>
+</html>

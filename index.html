@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beranda - Sehat Bersama</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header">
+            <img src="BAnner.png" alt="Header website">
+        </div>
+    </header>
+
+    <!-- AYAT BERJALAN -->
+    <div class="ayat">
+        <div class="ayat-text">
+            ✦ Amsal 17:22 "Hati yang gembira adalah obat yang manjur, tetapi semangat yang patah mengeringkan tulang." ✦
+        </div>
+    </div>
+
+    <!-- BINTANG JATUH -->
+    <div id="falling-container"></div>
+
+    <script>
+        function createStar() {
+            const container = document.getElementById('falling-container');
+            const star = document.createElement('div');
+
+            star.textContent = '⭐';
+            star.classList.add('mickey-item');
+
+            star.style.left = Math.random() * 100 + 'vw';
+
+            const size = Math.random() * 15 + 15;
+            star.style.fontSize = size + 'px';
+
+            const duration = Math.random() * 4 + 4;
+            star.style.animationDuration = duration + 's';
+
+            container.appendChild(star);
+
+            setTimeout(() => {
+                star.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createStar, 400);
+    </script>
+
+
+    <!-- NAVIGATION BAR -->
+    <nav class="topnav">
+
+        <a href="index.html">
+            <img src="beranda (1).png" alt="Beranda">
+        </a>
+
+        <!-- SDGS BUTTON + DROPDOWN -->
+        <div class="nav-dropdown">
+
+            <a href="sdgs.html" class="sdgs-nav-button">
+                <img src="sdgs (1).png" alt="SDGs">
+            </a>
+
+            <div class="dropdown-content">
+
+                <a href="sdgs.html#permasalahan">
+                    Permasalahan di Sekitarku
+                </a>
+
+                <a href="sdgs.html#solusi">
+                    Solusi
+                </a>
+
+                <a href="sdgs.html#tantangan">
+                    Tantangan
+                </a>
+
+                <a href="sdgs.html#pancasila">
+                    Hubungan dengan Pancasila
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- KERJA SAMA BUTTON + DROPDOWN -->
+        <div class="nav-dropdown">
+
+            <a href="kerjasama.html">
+                <img src="kerjasama.png" alt="Kerja Sama">
+            </a>
+
+            <div class="dropdown-content">
+
+                <a href="kerjasama.html#bilateral">
+                    Bilateral
+                </a>
+
+                <a href="kerjasama.html#regional">
+                    Regional
+                </a>
+
+                <a href="kerjasama.html#multilateral">
+                    Multilateral
+                </a>
+
+            </div>
+
+        </div>
+
+        <a href="IPS.html">
+            <img src="ips.png" alt="IPS">
+        </a>
+
+        <a href="tentangkami.html">
+            <img src="TENTANG KAMI.png" alt="Tentang Kami">
+        </a>
+
+        <a href="daftarpustaka.html">
+            <img src="daftarpustaka.png" alt="Daftar Pustaka">
+        </a>
+
+    </nav>
+
+
+    <!-- PERKENALAN DAN PENDAHULUAN -->
+    <div class="intro-box">
+
+        <h1>Hai Hai Teman-Teman! (≧∇≦)ﾉ</h1>
+
+        <p>
+            Halo teman-teman! Selamat datang di website
+            <i>Siswi Sehat, Masa Depan Kuat!</i> 🌷💗 Sebelum mulai menjelajahi
+            website ini, perkenalkan, saya Keisha dari kelas 92/31
+            yang akan menemani kalian belajar pada hari ini.
+            Kali ini, kita akan membahas salah satu tujuan penting
+            dalam <i>Sustainable Development Goals (SDGs)</i>,
+            yaitu <b>SDG 3: Kehidupan Sehat dan Sejahtera.</b> 🌍🩺
+        </p>
+
+        <h2>Websitenya tentang apa nih? (❁´◡`❁)</h2>
+
+        <p>
+            Pada kesempatan kali ini, kita akan mengenal lebih
+            dalam tentang pentingnya menjaga kesehatan fisik dan
+            mental, khususnya bagi para remaja. Kita juga akan
+            membahas berbagai permasalahan kesehatan yang sering
+            dialami siswi, penyebab dan dampaknya, serta upaya yang
+            dapat dilakukan untuk mengatasinya. Selain itu, kita
+            akan menjelajahi bagaimana Indonesia bekerja sama dengan
+            negara lain dalam mendukung tercapainya SDG 3.
+            Pastinya menarik, kan? Yuk, kita mulai perjalanan untuk
+            menjadi generasi yang lebih sehat dan peduli! 🌸💪
+        </p>
+
+    </div>
+
+
+    <!-- FUN FACT SNOOPY -->
+    <div class="funfact-section">
+
+        <div class="snoopy-left">
+            <img src="peanut1.jpg" alt="Peanuts picture 1">
+            <img src="peanut3.jpg" alt="Peanuts picture 2">
+        </div>
+
+        <div class="funfact-box">
+
+            <h2>(´･ω･`)? Did You Know?</h2>
+
+            <p>
+                Snoopy dan teman-teman Peanuts juga ikut mendukung SDG 3 melalui
+                kampanye <b>Take Care with Peanuts</b>! Kampanye global ini mengajak
+                masyarakat untuk membangun kebiasaan positif demi kesehatan
+                fisik, mental, dan kesejahteraan bersama. 🩺💗
+            </p>
+
+        </div>
+
+        <div class="snoopy-right">
+            <img src="peanut4.jpg" alt="Peanuts picture 3">
+            <img src="peanut2.jpg" alt="Peanuts picture 4">
+        </div>
+
+    </div>
+
+
+    <!-- APA ITU SDGS? -->
+    <div class="sdgs-section">
+
+        <div class="sdgs-text">
+
+            <h2>Apa itu SDGs? ( ﾉ ﾟｰﾟ)ﾉ</h2>
+
+            <p>
+                &emsp;Sustainable Development Goals (SDGs), atau Tujuan Pembangunan
+                Berkelanjutan, merupakan 17 tujuan global yang disepakati oleh
+                negara-negara anggota Perserikatan Bangsa-Bangsa (PBB) pada tahun
+                2015. SDGs dibentuk sebagai bagian dari Agenda 2030 untuk
+                mewujudkan kehidupan yang lebih sejahtera, adil, damai, dan
+                berkelanjutan bagi seluruh masyarakat dunia. Ketujuh belas tujuan
+                tersebut memiliki 169 target yang mencakup berbagai permasalahan
+                global, seperti pengentasan kemiskinan, penghapusan kelaparan,
+                peningkatan kesehatan, serta perlindungan lingkungan.
+            </p>
+
+            <p>
+                &emsp;Dalam pelaksanaannya, SDGs memiliki empat pilar pembangunan,
+                yaitu sosial, ekonomi, lingkungan, serta hukum dan tata kelola.
+                Keempat pilar ini saling berkaitan dalam memenuhi hak dasar
+                manusia, mendorong pertumbuhan ekonomi yang berkelanjutan,
+                menjaga kelestarian lingkungan, serta mewujudkan pemerintahan
+                yang adil dan bertanggung jawab. SDGs juga menerapkan prinsip
+                universal, inklusif, terintegrasi, dan partisipatif. Artinya,
+                tujuan ini berlaku bagi seluruh negara, tidak meninggalkan
+                siapa pun, serta membutuhkan keterlibatan berbagai pihak
+                untuk mencapainya.
+            </p>
+
+        </div>
+
+        <div class="sdgs-wheel-area">
+
+            <div class="sdgs-wheel">
+                <img src="sdg wheel.png" alt="Logo Sustainable Development Goals">
+            </div>
+
+            <a href="jenissdgs.html" class="sdgs-button">
+                Klik untuk Mempelajari Lebih Lanjut!
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- SCRIPT RODA SDGS -->
+    <script>
+        const wheel = document.querySelector('.sdgs-wheel');
+
+        let rotation = 0;
+        let speed = 0.6;
+        let isDragging = false;
+        let lastX = 0;
+        let lastTime = 0;
+
+        function animateWheel() {
+            if (!isDragging) {
+                rotation += speed;
+                speed += (0.6 - speed) * 0.025;
+            }
+
+            wheel.style.transform = `rotate(${rotation}deg)`;
+
+            requestAnimationFrame(animateWheel);
+        }
+
+        wheel.addEventListener('pointerdown', function(event) {
+            isDragging = true;
+            lastX = event.clientX;
+            lastTime = performance.now();
+
+            wheel.setPointerCapture(event.pointerId);
+        });
+
+        wheel.addEventListener('pointermove', function(event) {
+            if (!isDragging) return;
+
+            const currentTime = performance.now();
+            const deltaX = event.clientX - lastX;
+            const deltaTime = Math.max(currentTime - lastTime, 1);
+
+            const mouseSpeed = (deltaX / deltaTime) * 0.8;
+
+            rotation += deltaX * 1.5;
+            speed = Math.max(-20, Math.min(20, mouseSpeed));
+
+            lastX = event.clientX;
+            lastTime = currentTime;
+        });
+
+        function stopDragging() {
+            isDragging = false;
+        }
+
+        wheel.addEventListener('pointerup', stopDragging);
+        wheel.addEventListener('pointercancel', stopDragging);
+
+        animateWheel();
+    </script>
+
+
+    <!-- GALERI FOTO -->
+    <section class="gallery-section">
+
+        <h2 class="gallery-title">Galeri SDG 3 (❁´◡`❁)</h2>
+
+        <div class="gallery-folder">
+
+            <div class="gallery-container">
+
+                <div class="gallery-item">
+                    <img src="tindakan1.jpeg" alt="Foto galeri 1">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="tindakan3.jpg" alt="Foto galeri 2">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="tindakan2.jpg" alt="Foto galeri 3">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="tindakan4.jpg" alt="Foto galeri 4">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CREDITS FOOTER -->
+    <footer class="credits-footer">
+
+        <div class="credits-top">
+
+            <h2>A Little Note Before You Go ♡</h2>
+
+            <p>
+                Thank you for visiting a website made by
+                <b>Nathania Keisha Suprijadi</b> class 92/31!
+            </p>
+
+            <p>
+                Small steps today, a healthier world tomorrow.
+            </p>
+
+        </div>
+
+        <div class="credits-bottom">
+
+            <p class="credits-name">Made with Care ♡</p>
+
+            <p class="copyright">
+                © 2026 | Siswi Sehat, Masa Depan Kuat - SDG 3
+            </p>
+
+        </div>
+
+        <pre class="snoopy-art">
+⠀⠀⠀⠀⠀⡀⠀⠀⠀⠨⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠽⠅⠀⠀⠀⠀⠀⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠚⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠠⣤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣤⠶⠛⠉⠉⠉⠛⠲⢦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣤⣶⣾⣯⣭⡉⠉⠉⠉⢓⡢⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠠⠾⠯⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠙⢷⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣶⠟⠛⠉⠁⠀⠈⠙⠻⣟⡒⠈⠉⠉⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⡤⠶⠖⠒⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣆⠀⠀⠀⠀⠀⠀⠀⣰⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠈⢻⣦⠶⢄⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣠⡴⠛⠁⠀⠀⠀⠀⠀⠀⠰⣄⠀⠀⠀⠀⠀⠀⠀⠀⡠⢠⣦⣧⣶⣹⣆⠀⠀⠀⠀⠀⢰⣿⣿⠃⠀⠀⡀⠀⠀⠀⠀⠀⠀⠀⢿⠀⠀⠳⡄⠀⠀⠀⠀
+⠀⠀⠀⢀⡴⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠀⠀⠀⠀⠀⠀⣰⢣⣿⡿⣻⣿⣧⣿⠀⠀⠀⠀⣠⣿⡿⠃⠀⠀⠀⣳⡀⠀⠀⠀⠀⠀⠀⠘⠀⠀⠀⠘⡆⠀⠀⠀
+⠀⠀⠀⣼⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠃⣿⣿⣷⣿⣿⣿⢸⣧⣀⡤⠊⠁⠀⠀⠀⡴⠛⠿⠍⠙⠲⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⣀⠀⠀
+⠀⢀⣀⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡏⢸⣿⣿⣿⣿⣿⡿⣼⠏⠁⠀⠀⠀⠀⠀⠸⡿⠦⠀⠀⠀⠀⢹⠀⠀⠀⠀⠀⡀⠀⠀⠀⠀⠬⠛⡆
+⢰⣡⣤⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⣼⣿⣿⣿⣿⣿⢣⡟⠀⠀⠛⠛⠛⠛⠛⠛⠛⠂⠀⠀⠀⠀⢸⡇⠀⠀⠀⢰⡿⣄⠀⠀⠀⢀⣠⡇
+⠘⢿⣿⠟⠙⣤⣀⣀⡀⠀⠀⠀⢀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣼⡔⣿⣿⣿⡿⣛⣵⣿⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⠾⣄⣀⣀⣠⡼⠁⠈⠳⢤⣤⡤⠾⠁
+⠀⠀⠀⠀⠀⠀⠀⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠻⢮⣭⠵⠞⠉⠉⠉⠉⠙⠛⠛⠉⠛⠋⠉⠛⠛⠛⠛⠋⠉⠁⠀⠀⠉⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
+        </pre>
+
+    </footer>
+
+</body>
+</html>

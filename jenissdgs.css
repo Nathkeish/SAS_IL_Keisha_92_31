@@ -1,0 +1,532 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-image: url("download (5).jpg");
+    background-repeat: repeat;
+    background-size: 300px auto;
+    background-attachment: fixed;
+    background-color: rgb(255, 251, 233);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    height: auto;
+}
+
+.header img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* MOVING BIBLE VERSE */
+.ayat {
+    width: 100%;
+    overflow: hidden;
+    background-color: #FFF0C9;
+    color: white;
+    padding: 10px 0;
+    white-space: nowrap;
+}
+
+.ayat-text {
+    display: inline-block;
+    padding-left: 100%;
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+
+    -webkit-text-stroke: 3px #a79057;
+    paint-order: stroke fill;
+
+    animation: berjalan 25s linear infinite;
+}
+
+@keyframes berjalan {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.topnav {
+    position: relative;
+    z-index: 100;
+    overflow: visible;
+
+    width: 100%;
+    background-color: #C5DDF5;
+    padding: 15px 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.topnav > a {
+    display: block;
+}
+
+.topnav img {
+    width: 150px;
+    height: auto;
+    display: block;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.topnav img:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.05);
+}
+
+/* =========================
+   SDGS DROPDOWN MENU
+========================= */
+
+.dropdown {
+    position: relative;
+    display: block;
+}
+
+.dropdown-main {
+    display: block;
+}
+
+/* DROPDOWN BOX */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+
+    transform: translateX(-50%) translateY(10px);
+
+    width: 230px;
+    padding: 8px;
+
+    background-color: #FFFDF5;
+    border: 2px solid #A7D9F2;
+    border-radius: 14px;
+
+    box-shadow: 4px 5px 0px #A7D9F2;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: all 0.25s ease;
+    z-index: 1000;
+}
+
+/* DROPDOWN LINKS */
+.dropdown-menu a {
+    display: block;
+    padding: 11px 12px;
+
+    color: #477FA5;
+    background-color: transparent;
+
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    border-radius: 9px;
+    transition: 0.25s ease;
+}
+
+.dropdown-menu a:hover {
+    background-color: #C5DDF5;
+    color: #315D80;
+    transform: translateX(3px);
+}
+
+/* SHOW DROPDOWN */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+
+    transform: translateX(-50%) translateY(0);
+}
+
+/* =========================
+   SDGS HEADING
+========================= */
+
+.sdgs-heading {
+    width: 80%;
+    max-width: 900px;
+    margin: 45px auto 50px;
+    padding: 30px 35px;
+
+    background-color: #FFFDF5;
+    border: 2px solid #B9DDF0;
+    border-radius: 22px;
+
+    text-align: center;
+    box-shadow: 5px 5px 0px #A7D9F2;
+
+    transition: all 0.3s ease;
+}
+
+.sdgs-heading h1 {
+    color: #5B9FC5;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.sdgs-heading p {
+    color: #777;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+.sdgs-heading:hover {
+    transform: translateY(-6px);
+    box-shadow: 8px 10px 0px #8CCBEA;
+    background-color: #F5FBFF;
+}
+
+/* =========================
+   SDGS GRID
+========================= */
+
+.sdgs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+
+    width: 85%;
+    margin: auto;
+    padding-bottom: 60px;
+}
+
+/* SDGS CARD */
+.sdg-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    cursor: pointer;
+    aspect-ratio: 1 / 1;
+
+    box-shadow: 4px 4px 0px #A7D9F2;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sdg-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+/* DESCRIPTION OVERLAY */
+.sdg-description {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 22px;
+    text-align: center;
+
+    background: rgba(255, 253, 245, 0.76);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.sdg-description h3 {
+    color: #4D91B8;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.sdg-description p {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* HOVER EFFECT */
+.sdg-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 7px 9px 0px #8CCBEA;
+}
+
+.sdg-card:hover .sdg-description {
+    opacity: 1;
+}
+
+.sdg-card:hover img {
+    transform: scale(1.05);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .sdgs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 90%;
+        gap: 20px;
+    }
+
+    .sdg-description {
+        padding: 15px;
+    }
+
+    .sdg-description h3 {
+        font-size: 18px;
+    }
+
+    .sdg-description p {
+        font-size: 13px;
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 550px) {
+
+    .sdgs-grid {
+        grid-template-columns: 1fr;
+        width: 75%;
+    }
+
+    .sdgs-heading {
+        width: 90%;
+        padding: 25px 18px;
+    }
+
+    .sdgs-heading h1 {
+        font-size: 25px;
+    }
+
+    .sdgs-heading p {
+        font-size: 14px;
+    }
+
+    .topnav img {
+        width: 110px;
+    }
+
+    .topnav {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .ayat-text {
+        font-size: 18px;
+    }
+
+    .dropdown-menu {
+        width: 210px;
+    }
+
+    .dropdown-menu a {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================
+   BACK TO HOME BUTTON
+========================= */
+
+.back-home {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+
+    background-color: #C5DDF5;
+    color: #477FA5;
+
+    padding: 13px 22px;
+    border-radius: 30px;
+    border: 2px solid #A7D9F2;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+
+    box-shadow: 4px 4px 0px #8CCBEA;
+    transition: all 0.3s ease;
+}
+
+.back-home:hover {
+    background-color: #FFF0C9;
+    color: #9B8050;
+    transform: translateY(-5px);
+    box-shadow: 5px 7px 0px #DCCB9E;
+}
+
+/* =========================
+   CREDITS FOOTER
+========================= */
+
+.credits-footer {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-top: 3px solid #A7D9F2;
+}
+
+/* BAGIAN ATAS - BIRU */
+.credits-top {
+    width: 100%;
+    min-height: 190px;
+
+    background-color: #C5DDF5;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    line-height: 1.8;
+
+    padding: 30px 20px;
+}
+
+.credits-top h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+    color: #315D80;
+}
+
+.credits-top p {
+    font-size: 14px;
+    color: #477FA5;
+    margin: 5px 0;
+}
+
+/* BAGIAN BAWAH - KUNING */
+.credits-bottom {
+    width: 100%;
+    min-height: 75px;
+
+    background-color: #FFF0C9;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 12px 20px;
+
+    line-height: 1.6;
+}
+
+.credits-name {
+    font-weight: bold;
+    font-size: 14px;
+    color: #A88745;
+    margin: 0;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #A88745;
+    margin: 3px 0 0;
+}
+
+/* =========================
+   SNOOPY ASCII ART
+========================= */
+
+.snoopy-art {
+    position: absolute;
+
+    right: 5%;
+    bottom: 75px;
+
+    font-family: monospace;
+    font-size: 5px;
+    font-weight: bold;
+    line-height: 1.35;
+
+    white-space: pre;
+    color: #244B70;
+
+    margin: 0;
+    padding: 0;
+
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* =========================
+   FOOTER RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    .credits-top {
+        min-height: 190px;
+        padding: 25px 15px;
+    }
+
+    .credits-top h2 {
+        font-size: 19px;
+    }
+
+    .credits-bottom {
+        min-height: 75px;
+    }
+
+    .snoopy-art {
+        font-size: 3px;
+        right: 50%;
+        bottom: 75px;
+        transform: translateX(50%);
+    }
+
+}
